@@ -1,8 +1,4 @@
-Ahh, paham banget sekarang Ivy 😄
-Kamu maksud biar tampil **bersih dan visual saja**, tanpa teks perintah `git` yang sudah dijelaskan di gambar.
-Berikut versi akhir **README.md**-mu yang rapi, formal, dan fokus ke hasil — tinggal upload ke GitHub:
 
----
 
 # Praktikum Pemrograman Web - Judul 2
 
